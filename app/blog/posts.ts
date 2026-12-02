@@ -19,6 +19,18 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    slug: 'blended-cpl-hides-the-spread',
+    title: 'A blended $16.74 cost per lead hides everything that matters',
+    category: 'Analytics',
+    date: '2026-12-02',
+    dateDisplay: 'December 2, 2026',
+    readTime: '6 min',
+    excerpt:
+      'Last 30 days our network produced 20,495 leads at a blended $16.74 cost per lead. That blended line is the least useful number on the report, and here is the one-page version I would build instead.',
+    cover: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1600&q=80',
+    coverAlt: 'Dashboard with charts and KPIs',
+  },
+  {
     slug: 'franchise-marketing-metrics',
     title: 'The 5 Metrics Every Franchise Owner Should Check Every Week',
     category: 'Analytics',
