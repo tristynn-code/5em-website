@@ -19,6 +19,18 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    slug: 'report-the-median-not-the-average',
+    title: 'Report the median, not the average: 18,259 leads, one honest number',
+    category: 'Analytics',
+    date: '2026-12-23',
+    dateDisplay: 'December 23, 2026',
+    readTime: '6 min',
+    excerpt:
+      'Last 30 days across our network: 18,259 leads on $329,849.89 of ad spend at a blended $18.07 cost per lead. Here is why I do not put that number in front of franchisees, and what I send them instead.',
+    cover: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1600&q=80',
+    coverAlt: 'Dashboard with charts and KPIs',
+  },
+  {
     slug: 'franchise-marketing-metrics',
     title: 'The 5 Metrics Every Franchise Owner Should Check Every Week',
     category: 'Analytics',
